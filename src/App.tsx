@@ -8,13 +8,14 @@ export default function App() {
   return (
     <BrowserRouter>
       <Navbar />
-
-      <div className="p-6">
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/post/:id" element={<PostDetail />} />
-        </Routes>
+      <div className="min-h-screen bg-gradient-to-br from-violet-50 via-white to-indigo-50">
+        <div className="max-w-5xl mx-auto px-6 py-10">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/post/:id" element={<PostDetail />} />
+          </Routes>
+        </div>
       </div>
     </BrowserRouter>
   );
