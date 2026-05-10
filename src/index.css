@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Tailwind v4: theme didefinisikan langsung di CSS */
+@theme {
+  --color-primary: #1a1a2e;
+  --color-primary-foreground: #ffffff;
+  --color-accent: #e94560;
+  --color-accent-foreground: #ffffff;
+  --color-muted: #f3f4f6;
+  --color-muted-foreground: #6b7280;
+
+  --font-sans: 'Syne', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.5rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: #f9fafb;
+  -webkit-font-smoothing: antialiased;
+}
